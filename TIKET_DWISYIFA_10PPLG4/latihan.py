@@ -1,8 +1,8 @@
-# Program Menghitung Total Belanja 
+# Program Menghitung Luas Persegi Panjang 
 
-harga_barang = int(input("Masukan harga barang: "))
-jumlah_barang = int(input("Masukan jumlah barang: "))
+panjang = int(input("Masukan panjang: "))
+lebar = int(input("Masukan lebar: "))
 
-total = harga_barang*jumlah_barang
+luas = panjang * lebar 
 
-print("Total belanja adalah Rp",total)
+print ("Luas persegi panjang adalah", luas)
